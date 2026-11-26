@@ -1,0 +1,19 @@
+# App data (generated at run time)
+zaylo_data.json
+
+# Exported statements
+zaylo_statement_*.csv
+zaylo_statement_*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
